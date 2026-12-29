@@ -1,0 +1,1 @@
+window.__studioSite = {"files":["game/README.md","game/art.js","game/game.json","game/levels.js","game/main.js","game/sounds.js","index.html","lib/phaser.min.js","plugin.json","runtime.js","settings.json","style.css"],"id":"game","key":"game","name":"Game"};
