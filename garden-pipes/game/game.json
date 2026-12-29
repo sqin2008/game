@@ -1,0 +1,20 @@
+{
+  "schema": "studio.game/1",
+  "title": "Garden Pipes",
+  "width": 1280,
+  "height": 800,
+  "background": "#6fae55",
+  "help": "Click a pipe to turn it (Shift+click: the other way). No clock, no way to lose.",
+  "files": ["game/levels.js", "game/sounds.js", "game/art.js", "game/pipes.js", "game/main.js"],
+  "input": {
+    "back": ["ShiftLeft", "ShiftRight"],
+    "next": ["Space", "Enter"]
+  },
+  "pointer": true,
+  "seed": 7,
+  "check_seconds": 90,
+  "tune": [
+    { "id": "flow", "label": "Water speed", "min": 4, "max": 30, "step": 1, "value": 13, "unit": " pieces/s", "about": "How fast the water runs through the pipes" },
+    { "id": "turn", "label": "Turning time", "min": 80, "max": 400, "step": 10, "value": 190, "unit": " ms", "about": "How long a piece takes to turn" }
+  ]
+}
