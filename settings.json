@@ -1,0 +1,8 @@
+{
+  "what": "A small platformer: a little lantern spirit runs and jumps through a night wood, catches fireflies and reaches the gate",
+  "player": "anyone; easy to start, the last level takes a few tries",
+  "minutes": 5,
+  "controls": "keyboard and gamepad; buttons on a touch screen",
+  "style": "night forest, warm light on deep blue, round friendly shapes",
+  "notes": "Settings are the person's wishes for the game; the AI reads them before it writes or changes game/."
+}

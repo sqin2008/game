@@ -1,0 +1,11 @@
+{
+  "description": "A 2D game in code: a platformer, a puzzle, an arcade or card game. Tell your AI what you want to play; it builds it, plays every level itself and looks at its own pictures. Starts as Firefly Wood.",
+  "entry": "index.html",
+  "icon": "🎮",
+  "min_studio": "0.5.122",
+  "name": "Game",
+  "permissions": [],
+  "skill": "Game (Studio's template; the person's AI makes each game from it, on Phaser 4 in lib/). The game is plain files in game/, described in game/README.md: game.json (schema studio.game/1: title, width, height, files, input {action: [key codes, pad:…]}, touch, pointer, physics, tune: sliders the person drags, kept in kv game:tune), levels.js (levels as text), art.js (pictures painted in code), sounds.js, main.js (Phaser scenes, a bot that plays, G.game({scenes, levels, bot, state})). runtime.js keeps the time in steps of 1/60 s, seeds chance and records the inputs, so a run is repeatable; it stays as it is. settings.json holds the person's wishes. The page: the game with pause, restart, a level list, Watch it play (the bot), Tune, sound, full screen, and a status line. Keys: P pause, R restart, M sound, F full screen, besides the game's own. Best scores are in kv game:save. Actions for the AI: reload, check (the bot plays every level in a hidden copy), run (one level with given inputs), look (no arguments: the moment the person is at; times: moments of a hidden run), start, pause, resume, step, watch, set_tune, mute.",
+  "version": 1,
+  "wide": true
+}
