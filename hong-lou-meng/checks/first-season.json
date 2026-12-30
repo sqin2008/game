@@ -1,0 +1,103 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "English"
+    },
+    {
+      "do": "click",
+      "on": "Wang Xifeng Easy"
+    },
+    {
+      "do": "click",
+      "on": "Begin as Wang Xifeng"
+    },
+    {
+      "do": "click",
+      "on": "Accounts Office"
+    },
+    {
+      "do": "click",
+      "on": "Press for the rents"
+    },
+    {
+      "do": "expect",
+      "text": "The bailiffs bring in 650 taels"
+    },
+    {
+      "do": "select",
+      "on": "Place",
+      "value": "Lotus Pavilion"
+    },
+    {
+      "do": "click",
+      "on": "Call the poetry club"
+    },
+    {
+      "do": "expect",
+      "text": "How Li Wan judges"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "expect",
+      "text": "Your poem has"
+    },
+    {
+      "do": "click",
+      "on": "Go on (E)"
+    },
+    {
+      "do": "click",
+      "on": "End season"
+    },
+    {
+      "do": "expect",
+      "text": "You can still give 2 orders"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "expect",
+      "text": "The Consort Comes Home"
+    },
+    {
+      "do": "click",
+      "on": "Keep it warm and simple"
+    },
+    {
+      "do": "expect",
+      "text": "Chapter 1"
+    },
+    {
+      "do": "click",
+      "on": "Next season (E)"
+    },
+    {
+      "do": "expect",
+      "text": "Year 1, Summer"
+    },
+    {
+      "do": "shot"
+    }
+  ],
+  "page": "?fresh",
+  "width": 1500
+}

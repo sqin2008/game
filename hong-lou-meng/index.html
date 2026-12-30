@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="generator" content="PriorStates Studio"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 100 100&#39;%3E%3Ctext y=&#39;.9em&#39; font-size=&#39;90&#39;%3E🏮%3C/text%3E%3C/svg%3E"><script src="studio/app.js"></script><script src="studio/studio.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红楼梦 Hong Lou Meng</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/garden.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<!-- the frame: toolbar, the open screen (js/screens.js, js/club.js), status line. Its words are put in by js/main.js -->
+<div id="app">
+  <header class="bar">
+    <span class="brand">红楼梦 <small>Hong Lou Meng</small></span>
+    <button id="tomap" data-act="view" data-view="map" hidden></button>
+    <button id="topeople" data-act="view" data-view="people" hidden></button>
+    <button id="tochapters" data-act="view" data-view="chapters" hidden></button>
+    <button id="tobook" data-act="book"></button>
+    <div id="res"></div>
+    <span class="grow"></span>
+    <button id="newgame" data-act="newgame" hidden></button>
+    <button id="help" data-act="help"></button>
+    <button id="settings" data-act="settings"></button>
+    <select id="lang" data-in="lang" title="Language 语言" aria-label="Language 语言"></select>
+    <button id="sound" data-act="sound"></button>
+    <button id="music" data-act="music" hidden></button>
+    <button id="end" class="main" data-act="endseason" hidden></button>
+  </header>
+  <main id="view"></main>
+  <footer class="status"><span id="line" role="status"></span><span class="grow"></span><span id="counts"></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+/* The people, the places and the three whose story can be played. Every text is a pair [English, 中文].
+ * people: at = where they live; bond and health at the start (0–100); wane = health lost each season; verse = the lines about
+ * them in the novel's fifth chapter (the ledgers of the Land of Illusion), with an English rendering. */
+export const PEOPLE = {
+  baoyu: { name: ['Jia Baoyu', '贾宝玉'], at: 'yihong', bond: 50, health: 80, poet: 15,
+    bio: ['Born with a jade in his mouth, the hope and despair of his father. He loves poems and his cousins, and hates examination essays.', '衔玉而生，乃贾府众望所系，却最厌八股仕途。终日在姊妹丛中，以诗酒为乐，待人一片痴心。'],
+    verse: ['He seeks out sorrow for no reason, and at times seems simple or mad.', '无故寻愁觅恨，有时似傻如狂。'] },
+  daiyu: { name: ['Lin Daiyu', '林黛玉'], at: 'xiaoxiang', bond: 40, health: 55, wane: 6, poet: 19,
+    bio: ['An orphan taken in by her grandmother. The finest poet in the garden, quick to tears and never strong.', '自幼失怙，寄居外祖母家。才情冠绝群芳，心较比干多一窍，病如西子胜三分。'],
+    verse: ['Pity the talent that sang of willow-down: a jade belt hangs in the wood.', '堪怜咏絮才，玉带林中挂。'] },
+  baochai: { name: ['Xue Baochai', '薛宝钗'], at: 'hengwu', bond: 40, health: 80, poet: 19,
+    bio: ['Calm, learned and kind to everyone, she wears a gold locket whose words match those on Baoyu’s jade.', '品格端方，博学宽厚，上下无不称心。项上金锁所镌之语，恰与宝玉之玉成对。'],
+    verse: ['Alas for virtue that never stopped the loom: a gold pin lies buried in snow.', '可叹停机德，金簪雪里埋。'] },
+  xiangyun: { name: ['Shi Xiangyun', '史湘云'], at: 'hengwu', bond: 40, health: 85, poet: 17,
+    bio: ['Grandmother’s great-niece: cheerful, outspoken, fond of wine, and once found asleep on a bench under fallen peonies.', '贾母侄孙女，英豪阔大，爱说爱笑。曾醉卧芍药裀上，落花满身。'],
+    verse: ['What use were wealth and rank? The Xiang flows away and the clouds of Chu fly.', '富贵又何为，湘江水逝楚云飞。'] },
+  tanchun: { name: ['Jia Tanchun', '贾探春'], at: 'qiushuang', bond: 40, health: 85, poet: 15,
+    bio: ['The third young lady: clear-headed and brave. She founded the poetry club, and could run the house better than its men.', '三姑娘，精明敏达，有男儿之志。首倡诗社，兴利除弊，人称“玫瑰花儿”，又香又刺手。'],
+    verse: ['So able, so high of purpose, but born when the days were ending.', '才自精明志自高，生于末世运偏消。'] },
+  liwan: { name: ['Li Wan', '李纨'], at: 'daoxiang', bond: 45, health: 80,
+    bio: ['The widow of Baoyu’s elder brother. She lives quietly for her son Jia Lan, and judges the poetry club’s verses.', '贾珠之妻，青年守节，惟以教子为事。诗社推为掌坛，评诗最公。'],
+    verse: ['Peach and plum have set their fruit; who in the end is like the pot of orchids?', '桃李春风结子完，到头谁似一盆兰。'] },
+  miaoyu: { name: ['Miaoyu', '妙玉'], at: 'longcui', bond: 25, health: 80,
+    bio: ['A young nun who kept her hair. Proud and fastidious, she makes tea with snow from plum blossom kept five years in a jar.', '带发修行，孤高洁癖。曾收梅花上雪，埋地五年，方取以烹茶。'],
+    verse: ['She longed to be clean, but was she ever? She spoke of emptiness.', '欲洁何曾洁，云空未必空。'] },
+  yingchun: { name: ['Jia Yingchun', '贾迎春'], at: 'ouxiang', bond: 35, health: 75,
+    bio: ['The second young lady, so gentle that the servants call her “Miss Wood”. She lets others decide for her.', '二姑娘，性情懦弱，诨名“二木头”。凡事听人主张，不与人争。'],
+    verse: ['He is a wolf of Zhongshan: once he has his way, he is savage.', '子系中山狼，得志便猖狂。'] },
+  xichun: { name: ['Jia Xichun', '贾惜春'], at: 'ouxiang', bond: 30, health: 80,
+    bio: ['The youngest young lady. Told to paint the whole garden, she thinks more and more of leaving the world.', '四姑娘，善丹青，奉命绘大观园图。年纪虽小，心已冷了大半，常与尼姑为伴。'],
+    verse: ['She saw that no spring lasts, and changed her silks for the nun’s dark robe.', '勘破三春景不长，缁衣顿改昔年妆。'] },
+  jiamu: { name: ['Grandmother Jia', '贾母'], at: 'rongqing', bond: 50, health: 75, wane: 3,
+    bio: ['The Lady Dowager, head of the family. She loves company, good food and Baoyu, and her word settles everything.', '史太君，阖府之尊。最喜热闹，疼爱宝玉、黛玉如命；她一开口，无人敢驳。'] },
+  wangfuren: { name: ['Lady Wang', '王夫人'], at: 'rongqing', bond: 45, health: 75,
+    bio: ['Baoyu’s mother. She fasts and prays, says little, and fears that some pretty maid will lead her son astray.', '宝玉之母，吃斋念佛，不多言语，惟恐丫鬟们带坏了宝玉。'] },
+  jiazheng: { name: ['Jia Zheng', '贾政'], at: 'rongqing', bond: 40, health: 80,
+    bio: ['Baoyu’s father, an upright official who understands books better than people or money.', '宝玉之父，为人端方正直，于俗务一概不通，训子极严。'] },
+  xifeng: { name: ['Wang Xifeng', '王熙凤'], at: 'zhangfang', bond: 45, health: 65, wane: 3,
+    bio: ['The young mistress who runs the household. Brilliant, funny and feared, she lends the servants’ wages out at interest.', '人称“凤辣子”，掌荣府家务。言谈极爽利，心机极深细，私放月钱，积怨不少。'],
+    verse: ['A phoenix came in an age that was ending, and all admired her gifts.', '凡鸟偏从末世来，都知爱慕此生才。'] },
+  pinger: { name: ['Ping’er', '平儿'], at: 'zhangfang', bond: 50, health: 80,
+    bio: ['Xifeng’s chief maid, who carries the keys and quietly mends what her mistress breaks.', '凤姐心腹，掌总钥匙。处事公道，常在暗中周全众人。'] },
+  xiren: { name: ['Xiren', '袭人'], at: 'yihong', bond: 45, health: 80,
+    bio: ['Baoyu’s first maid: patient and sensible, always trying to make him study.', '宝玉房中大丫鬟，温柔和顺，时时规劝宝玉读书。'],
+    verse: ['In vain so gentle and yielding, in vain like cassia and orchid.', '枉自温柔和顺，空云似桂如兰。'] },
+  qingwen: { name: ['Qingwen', '晴雯'], at: 'yihong', bond: 45, health: 65,
+    bio: ['The prettiest of Baoyu’s maids, with the quickest needle and the sharpest tongue.', '宝玉房中丫鬟，模样最标致，针线最巧，性如爆炭，口角锋芒。'],
+    verse: ['Her heart was higher than the sky, her body was a servant’s.', '心比天高，身为下贱。'] },
+  yuanchun: { name: ['Consort Yuanchun', '元妃'], at: 'court', bond: 50, health: 70,
+    bio: ['The eldest young lady, now an imperial consort. The garden was built for her one visit home.', '贾府大小姐，才选凤藻宫，加封贤德妃。大观园即为其省亲而建。'],
+    verse: ['Where the pomegranate blooms it lights the palace; can three springs equal the first?', '榴花开处照宫闱，三春争及初春景。'] },
+  liulaolao: { name: ['Granny Liu', '刘姥姥'], at: 'village', bond: 20, health: 90,
+    bio: ['A poor farmer’s wife, distantly connected to the Wangs. She plays the fool to please, and never forgets a kindness.', '乡间老妪，与王家略有瓜葛。装憨取笑以娱众人，受人一饭之恩，终身不忘。'] },
+};
+
+// x, y: where the plaque stands on the painted map, in percent
+export const PLACES = {
+  yihong: { name: ['Happy Red Court', '怡红院'], x: 16, y: 53, line: ['Crab-apple red, banana green', '怡红快绿'] },
+  xiaoxiang: { name: ['Bamboo Lodge', '潇湘馆'], x: 19, y: 22, line: ['Where the phoenix comes to rest', '有凤来仪'] },
+  hengwu: { name: ['Alpinia Park', '蘅芜苑'], x: 85, y: 45, line: ['Pure fragrance of orchid and angelica', '蘅芷清芬'] },
+  qiushuang: { name: ['Autumn Studio', '秋爽斋'], x: 84, y: 68, line: ['Paulownias, and a desk ten feet long', '桐剪秋风'] },
+  daoxiang: { name: ['Paddy-Sweet Cottage', '稻香村'], x: 81, y: 24, line: ['Apricot flags in sight', '杏帘在望'] },
+  longcui: { name: ['Green Lattice Nunnery', '栊翠庵'], x: 46, y: 17, line: ['Red plums in the snow', '琉璃世界'] },
+  ouxiang: { name: ['Lotus Pavilion', '藕香榭'], x: 52, y: 47, line: ['Where the poetry club meets', '芙蓉影破'] },
+  rongqing: { name: ['Hall of Glory', '荣庆堂'], x: 43, y: 83, line: ['Grandmother’s hall', '钟鸣鼎食'] },
+  zhangfang: { name: ['Accounts Office', '账房'], x: 14, y: 87, line: ['Silver comes in, more goes out', '出多入少'] },
+};
+
+export const HEROES = {
+  xifeng: { c: '#a32a20', level: ['Easy', '易'], hard: 0.9, silver: 3600, face: 55, harmony: 55, scandal: 32,
+    intro: ['You hold the keys and the accounts. There is silver in the chest, but it was not all honestly come by, and the servants are afraid of you.', '掌一府之钥，管上下之账。箱中有银，来路却未必干净；人人怕你，未必人人服你。'],
+    gift: ['Rents bring 200 taels more', '收租多得银二百两'],
+    wish: ['Come through the raid with 3,000 taels, having been good to Granny Liu', '抄家之后尚存银三千两，且曾善待刘姥姥'] },
+  tanchun: { c: '#2f5f95', level: ['Medium', '中'], hard: 1.3, silver: 1900, face: 50, harmony: 48, scandal: 24,
+    intro: ['With Xifeng ill, the keys come to you. You see where the money leaks, but you are young, a concubine’s daughter, and everyone is watching.', '凤姐抱病，托你理家。弊端看得分明，只是年轻面嫩，又系庶出，人人都等着看你的笑话。'],
+    gift: ['Garden plots yield half as much again', '园圃承包，所获多五成'],
+    wish: ['Let all four garden plots, and end with harmony of 60', '四处园圃尽行承包，且终局时和睦不低于六十'] },
+  baoyu: { c: '#7a3b8f', level: ['Hard', '难'], hard: 1.4, silver: 1900, face: 50, harmony: 60, scandal: 26,
+    intro: ['You never cared for accounts. But if the house falls, the garden falls with it, and everyone in it, and Daiyu is coughing again.', '你素来不理家务。只是大厦一倾，园中姊妹风流云散；何况黛玉近来，又咳得紧了。'],
+    gift: ['Your visits please people more', '探访姊妹，情谊倍增'],
+    wish: ['Win Grandmother’s consent to marry Daiyu, and keep her alive', '说动贾母，成就木石前盟，保得黛玉平安'] },
+};
+
+export const SEASONS = [['Spring', '春'], ['Summer', '夏'], ['Autumn', '秋'], ['Winter', '冬']];
+export const YEARS = [['Year 1', '元年'], ['Year 2', '二年'], ['Year 3', '三年'], ['Year 4', '四年']];
+export const LEFT = { died: ['Died', '已逝'], married: ['Married away', '已嫁'], dismissed: ['Sent away', '被逐'], nun: ['Became a nun', '出家'] };

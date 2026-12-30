@@ -1,0 +1,44 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "原著"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "click",
+      "on": "甄士隐梦幻识通灵"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "甄士隐梦幻识通灵"
+    },
+    {
+      "do": "key",
+      "value": "ArrowRight"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "第二回"
+    },
+    {
+      "do": "click",
+      "on": "原著"
+    },
+    {
+      "do": "expect",
+      "text": "开卷：贾探春"
+    }
+  ]
+}

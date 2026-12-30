@@ -1,0 +1,62 @@
+/* What this game adds to base.css: the garden map, a place, the people, an event, the poetry club. */
+h1, h2, .serif { font-family: Georgia, "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif; }
+.face { object-view-box: inset(4% 14% 24% 14%); }
+#res span { white-space: nowrap; } #res .low { color: var(--bad); }
+:lang(en) #res i { display: none; } @media (max-width: 1250px) { #res i { display: none; } }
+/* map */
+.gmap { container-type: size; display: grid; place-items: center; background: #cdb98d; border: 1px solid #8a6d45; border-radius: 5px; overflow: hidden; }
+.gmap .sheet { position: relative; width: min(100cqw, 150cqh); aspect-ratio: 3 / 2; box-shadow: 0 0 0 2px #2a1f17, 0 0 30px #2a1f1755; }
+.gmap .sheet > img { display: block; width: 100%; height: 100%; background: #e8d5ab; }
+:root[data-theme="dark"] .gmap { background: #3a2e22; } :root[data-theme="dark"] .gmap .sheet > img, :root[data-theme="dark"] .cityhead .scene { filter: brightness(.82) sepia(.12); }
+.spot { position: absolute; transform: translate(-50%, -50%); height: auto; padding: 0; border: 0; background: none; display: grid; justify-items: center; gap: 3px; color: #2b2018; }
+.spot b { padding: 2px 9px; border: 1.5px solid #2a1f17; border-radius: 3px; background: #fbf3dfee; font: 700 15px Georgia, "Songti SC", "SimSun", serif; box-shadow: 0 0 0 2px #fbf3df88, 1px 3px 6px #2a1f1766; }
+.spot:hover b, .spot.mine b { color: #a32a20; border-color: #a32a20; } .spot:hover b { background: #fff; }
+.spot .who { display: flex; } .spot .who img { border-radius: 50%; margin: 0 -3px; box-shadow: 0 0 0 1.5px #fbf3df, 0 0 0 2.5px #8a6d45; } .spot .who img.ill { box-shadow: 0 0 0 1.5px #fbf3df, 0 0 0 3.5px #c0321f; }
+.legend { position: absolute; left: 2%; top: 3%; display: none; }
+.danger { height: 10px; border-radius: 5px; background: linear-gradient(to right, #4f8a57 0 35%, #d29a35 35% 60%, #a32a20 60%); position: relative; margin: 10px 0 4px; } .danger i { position: absolute; top: -4px; width: 4px; height: 18px; margin-left: -2px; border-radius: 2px; background: var(--fg); box-shadow: 0 0 0 1.5px var(--panel); }
+.sum { width: 100%; border-collapse: collapse; } .sum td { padding: 2px 0; } .sum td:last-child { text-align: right; font-variant-numeric: tabular-nums; } .sum tr:last-child td { border-top: 1px solid var(--line); font-weight: 700; }
+.goal { padding: 8px 10px; border-left: 4px solid var(--accent); background: var(--soft); font-family: Georgia, "Songti SC", "SimSun", serif; } .goal small { display: block; font-family: system-ui, sans-serif; color: var(--muted); }
+/* a place */
+.cityhead .scene { background-position: right 42%; } .plaque { padding-left: 18px; }
+.placegrid { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 4px; }
+.fx { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 4px; } .fx span { padding: 0 6px; border-radius: 8px; font-size: 12px; line-height: 18px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); white-space: nowrap; } .fx .up { color: var(--good); } .fx .down { color: var(--bad); }
+.order .no { color: var(--bad); font-weight: 400; }
+.person { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 4px 14px; padding: 10px 0; border-bottom: 1px solid var(--line); } .person:last-child { border: 0; } .person > img { width: 92px; height: 92px; }
+.person h3 { margin: 0; font: 700 17px Georgia, "Songti SC", "SimSun", serif; } .person h3 small { font: 12px system-ui, sans-serif; color: var(--muted); margin-left: 6px; }
+.person > img { grid-row: span 2; } .placegrid.alone { grid-template-columns: minmax(0, 1fr); } .alone .folk { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 0 24px; } .alone .person { align-content: start; }
+.bars { justify-content: start; display: grid; grid-template-columns: auto minmax(60px, 160px) 28px; gap: 2px 8px; align-items: center; font-size: 12px; } .bars b { text-align: right; font-variant-numeric: tabular-nums; } .meter .ok { background: var(--good); }
+.cares { display: flex; flex-wrap: wrap; gap: 4px; grid-column: 2; margin-top: 4px; } .cares button { height: auto; padding: 4px 10px; text-align: left; } .cares small { display: block; color: var(--muted); }
+/* people */
+.gone { opacity: .55; } .gone img { filter: grayscale(1); }
+.verse { font: italic 15px/1.6 Georgia, "Songti SC", "SimSun", serif; color: var(--bad); margin: 8px 0; } :lang(zh-Hans) .verse, :lang(zh-Hant) .verse { font-style: normal; letter-spacing: .1em; }
+/* an event */
+.event { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .8fr); gap: 4px; } .event .pane { overflow: auto; } .tale { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 20px 6%; }
+.tale .couplet p { font: 700 23px/1.6 Georgia, "Songti SC", "SimSun", serif; } :lang(en) .tale .couplet p { font-size: 20px; } .tale .body { font: 17px/1.9 Georgia, "Songti SC", "SimSun", serif; max-width: 62ch; } .tale .cast { display: flex; gap: 14px; } .tale .cast img { width: clamp(90px, 11vw, 150px); height: auto; aspect-ratio: 1; box-shadow: 0 0 0 1px #8a6d45, 0 0 0 4px #f3e6c6, 0 0 0 5px #8a6d4588; }
+.choices2 { display: grid; gap: 6px; align-content: center; } .choice { height: auto; white-space: normal; text-align: left; padding: 12px 16px; border-left: 5px solid var(--accent); } .choice b { font: 700 17px Georgia, "Songti SC", "SimSun", serif; } .choice .no { color: var(--bad); font-size: 13px; display: block; }
+:lang(en) .huimu .couplet p { letter-spacing: 0; font-size: 17px; }
+.verse4 { font: 21px/1.9 Georgia, "Songti SC", "SimSun", serif; } :lang(en) .verse4 { font-size: 18px; } .verse4 p { min-height: 1.9em; } .verse4 p.now { border-bottom: 1px dashed var(--accent); }
+/* the poetry club */
+.club { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(300px, 1fr); gap: 4px; } .club .pane { overflow: auto; } .slip { width: 100%; height: auto; white-space: normal; text-align: left; display: block; margin: 6px 0; padding: 10px 14px; } .slip b { display: block; font: 700 20px Georgia, "Songti SC", "SimSun", serif; } .slip kbd { float: right; font: 12px system-ui, sans-serif; color: var(--muted); }
+.poem { display: grid; grid-template-columns: 1fr auto; gap: 0 14px; align-items: center; } .poem .fx { margin: 0; }
+.poemlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px; margin-top: 8px; }
+.chapters { width: 100%; } .chapters td { height: auto; padding: 6px; } .chapters td p { font-family: Georgia, "Songti SC", "SimSun", serif; }
+@media (max-width: 900px) { .placegrid, .event, .club { grid-template-columns: minmax(0, 1fr); overflow: auto; } .event .pane, .club .pane { overflow: visible; } .spot b { font-size: 12px; padding: 1px 5px; } .spot .who { display: none; } .gmap { min-height: 300px; } }
+
+.clubart { display: block; width: 100%; aspect-ratio: 3 / 2; margin-top: 14px; border: 1px solid #8a6d45; background: #e8d5ab; }
+:root[data-theme="dark"] .clubart { filter: brightness(.82) sepia(.12); }
+.about { grid-column: 1 / -1; max-width: 62ch; font: 15px/1.8 Georgia, "Songti SC", "SimSun", serif; }
+.endart { width: min(100%, 62vh); margin: 0; }
+/* an event's painting; the portraits stand in until it is painted */
+.eventart { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid #8a6d45; box-shadow: 0 0 0 4px #f3e6c6, 0 0 0 5px #8a6d4588; cursor: zoom-in; }
+.tale { justify-content: safe center; } .tale .eventart { width: min(100%, 66vh); margin: 5px; } .tale:has(.eventart) .cast { display: none; }
+.book { padding: 10px 24px 40px; } .bookbody { max-width: 40em; margin: 0 auto; font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", "Noto Serif SC", serif; font-size: 18px; line-height: 2; }
+.bookbody h1 { font-size: 22px; line-height: 1.5; text-align: center; margin: 16px 0 24px; } .bookbody p { margin: 0 0 .9em; text-indent: 2em; } .bookbody p:has(br) { text-indent: 0; text-align: center; color: var(--muted); }
+.book > .row { max-width: 40em; margin: 0 auto; justify-content: space-between; } #booklist td.n { width: 34px; color: var(--muted); text-align: right; } #booklist tr.reached td:nth-child(2) { font-weight: 600; } #booklist tr.reached td.n::after { content: ' ●'; color: var(--bad); }
+.story .eventart { width: min(100% - 10px, 60vh); } .side .eventart { width: calc(100% - 10px); margin: 5px 5px 16px; }
+:root[data-theme="dark"] .eventart { filter: brightness(.85) sepia(.1); }
+
+.booklinks { margin: 8px 5px; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.booklinks button { font-size: 13px; }
+
+::highlight(reading) { background-color: #f0d680; color: #2a1d10; }
+:root[data-theme="dark"] ::highlight(reading) { background-color: #7a5a1c; color: #fff4d6; }

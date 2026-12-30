@@ -1,0 +1,64 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "繁體中文"
+    },
+    {
+      "do": "expect",
+      "text": "大廈將傾"
+    },
+    {
+      "do": "click",
+      "on": "賈寶玉 難"
+    },
+    {
+      "do": "click",
+      "on": "開卷：賈寶玉"
+    },
+    {
+      "do": "click",
+      "on": "瀟湘館"
+    },
+    {
+      "do": "click",
+      "on": "延醫調治"
+    },
+    {
+      "do": "expect",
+      "text": "太醫與林黛玉診了脈"
+    },
+    {
+      "do": "click",
+      "on": "人物"
+    },
+    {
+      "do": "expect",
+      "text": "史湘雲"
+    },
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "简体中文"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "click",
+      "on": "结束本季"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "expect",
+      "text": "元妃省亲"
+    }
+  ],
+  "page": "?fresh",
+  "width": 1500,
+  "dark": true
+}

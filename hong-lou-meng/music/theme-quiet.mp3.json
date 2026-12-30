@@ -1,0 +1,14 @@
+{
+ "bpm": 66,
+ "by": "AI, made in PriorStates Studio on this computer",
+ "for": "Hong Lou Meng, the theme song of the title screen: a quieter instrumental version with no singing",
+ "loop": [
+  12.501,
+  45.212
+ ],
+ "schema": "studio.song/1",
+ "seconds": 45.21,
+ "style": "very soft Chinese classical instrumental, low guzheng and pipa arpeggios, a bamboo xiao flute far away, quiet strings, slow and wistful, plays softly under a game, gentle and unobtrusive",
+ "title": "大厦将倾 · 静夜器乐",
+ "version": "20261230-133250-902d"
+}

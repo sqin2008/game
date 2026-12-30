@@ -1,0 +1,22 @@
+{
+  "description": "Hong Lou Meng: a turn-based game of the Dream of the Red Chamber. Run the Jia household for four years, look after the people of the garden, win at the poetry club, and face the raid.",
+  "entry": "index.html",
+  "icon": "🏮",
+  "min_studio": "0.5.122",
+  "name": "Hong Lou Meng",
+  "permissions": [],
+  "runs": [
+    "computer"
+  ],
+  "version": 3,
+  "wide": true,
+  "skill": "A turn-based story and household game after Dream of the Red Chamber, made in the style of the Sanguo app; plain ES modules, no engine. js/data.js: 18 people, 9 places (x, y in percent on the painted map), 3 playable heroes (hard = how fast things get worse). js/settings.js: DEFAULTS, every number to tune (kv settings holds only what the person changed: orders, sound). js/game.js: the state G.s, ORDERS (household, by place), CARES (visit, gift, doctor), endSeason, choose, danger(), the raid, ENDINGS. js/events.js: one story event a season (turn 0 to 15) with choices; fx keys silver, face, harmony, scandal, merit, danger, allHealth, bond, health, left, flag; the first whose when() holds is told. js/contest.js and js/verses.js: the poetry club, 4 themes by season, 5 candidate lines for each of 4 places, original lines; js/club.js shows it. js/screens.js: the other screens as HTML strings. js/main.js: screens, clicks, keys, the AI's actions. js/weather.js (from Sanguo) repaints art/m/scene-<place or garden>.jpg for the season. art/p/<person>.jpg: 440 px woodblock portraits; art/e/<event id>.jpg: a painting for each story event, 1200 px, made with the characters' portraits as references (a new event needs one; until then the portraits of its who are shown). art/credits.json has every picture's prompt. Languages: every text is a pair [English, simplified Chinese], shown by T(pair) or t(en, zh) in js/i18n.js; 繁體中文 is made character by character with js/trad.js (add any new character that differs). Saved texts are pairs too, so they follow the language. kv lang: en, zh, zht. kv save: {v: 1, hero, seed, turn 0-15 (0 = spring of year 1), silver, face (standing), harmony, scandal (0-100), merit (good deeds), cuts, plots, loans, orders (left this season), done (orders given this season: kind or kind:person), people {id: {bond, health, left?: died|married|dismissed|nun}}, flags {woodstone, goldjade, raid, danger}, news [{text: pair, tone}], event (id waiting for a choice), report, contest {theme, rivals, n, picks, hand, redraw, result} or null, chapters [{turn, title, event (its name), id (the event's id; absent in early saves, found by name), text, choice, lines, danger}], poems [{turn, theme, picks, points, place}], over (fulfilled, standing, ruined, scattered, worn or null), view, place}. The book: js/book.js and book/ (hans/NNN.txt and hant/NNN.txt, 120 chapters of the novel from Wikisource, book/index.json the titles); the Book button (key B) opens it on any screen, even before a game; kv book = the chapter last read. ?look=<screen> draws the saved game without saving. Reading aloud: js/speak.js cuts the text into sentences and lights the one being read; the voice is Studio's own, through the Kit's speak block (_kit/speak.js, imported from /kit/1/speak.js), so Chinese is read on a computer without a Chinese voice.",
+  "blocks": {
+    "speak": {
+      "version": 1,
+      "files": {
+        "speak.js": "b081da78e341a11ed3cc592c68ccaee9ae20b109a6be6b846796bfe32ebd6222"
+      }
+    }
+  }
+}

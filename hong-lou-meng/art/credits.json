@@ -1,0 +1,331 @@
+[
+    {
+        "file":  "art/p/baochai.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Xue Baochai from Dream of the Red Chamber: a calm, dignified young lady of 17 with a full round face, smooth fair skin, composed faint smile, neat black hair in a rounded bun with a peony, a honey-yellow and soft plum robe, a gold locket on a necklace. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/baoyu.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Jia Baoyu from Dream of the Red Chamber: a handsome, gentle, round-faced young nobleman of 16, dreamy kind eyes, small gold coronet over his topknot, a red forehead band with two golden dragons, a bright red robe with gold butterflies, a gold necklace with a small oval jade pendant. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/daiyu.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Lin Daiyu from Dream of the Red Chamber: a delicate, slender 16-year-old young lady with faintly knitted brows, thoughtful, bright eyes, pale skin, black hair in a simple high bun with one white jade pin and a small flower, a pale green and white robe with a bamboo-leaf pattern on the collar. Style: hand-tinted Ming-dynasty woodblock print illustration, as in old illustrated editions of classic Chinese novels: confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/m/scene-garden.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A bird\u0027s-eye view map painting of a grand Qing-dynasty private garden and mansion (the Grand View Garden), as in old hand-tinted garden plans. A large winding lake in the centre with a zigzag bridge and a small open pavilion on it; around it, well separated from each other with trees, rocks and paths between: nine distinct walled courtyards with grey tiled roofs and red pillars - top left one hidden in bamboo, top centre a small hilltop nunnery with red plum trees, top right thatched cottages with a vegetable field and apricot trees, middle left a courtyard with a large crab-apple tree and banana plants, middle right a cool plain house among strange rocks and vines, lower right a spacious study with tall paulownia trees; along the bottom edge the big formal halls of the mansion with a large main hall in the middle and an accounts office courtyard at lower left. A white wall encloses everything. Style: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, …"
+    },
+    {
+        "file":  "art/p/jiamu.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Grandmother Jia (the Lady Dowager) from Dream of the Red Chamber: a stately, kindly old noblewoman of about 78 with silver-white hair, laughing wrinkled eyes, a dark headband with a large pearl, a deep purple and gold brocade robe with longevity patterns. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/jiazheng.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Jia Zheng from Dream of the Red Chamber: a stern, upright Confucian official and father of about 52, frowning brows, long thin black beard streaked with grey, black gauze official\u0027s hat, a dark blue official robe with a round collar. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/liulaolao.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Granny Liu from Dream of the Red Chamber: a cheerful, shrewd old peasant woman of 75 with a sun-browned wrinkled face and a gap-toothed grin, grey hair comically stuck full of many big colourful chrysanthemums, a patched indigo cotton jacket. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/liwan.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of the young widow Li Wan from Dream of the Red Chamber: a gentle, quiet woman of 26 with a kind plain face and modest downcast eyes, simple hair with one silver pin, no jewels, a plain slate-blue robe with a white inner collar. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/miaoyu.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of the nun Miaoyu from Dream of the Red Chamber: a beautiful, aloof young lay nun of 19 who keeps her long black hair under a pale gauze nun\u0027s cap, cool proud eyes, a plain robe of pale grey and white patchwork lozenges, prayer beads, a sprig of red plum blossom beside her. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/pinger.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Ping\u0027er from Dream of the Red Chamber: Wang Xifeng\u0027s trusted chief maid, a graceful, fair-minded woman of 20 with warm clever eyes, neat hair with two gold pins and a twin orchid, a ring of keys at her collar, a russet jacket with a pale yellow waistcoat. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/qingwen.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of the maid Qingwen from Dream of the Red Chamber: a pretty, fiery, proud 16-year-old maidservant with sharp bright eyes and a raised chin, hair in a slightly careless side bun with a red ribbon, a maid\u0027s green waistcoat over a rose-red jacket. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/m/scene-daoxiang.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Paddy-Sweet Cottage (Daoxiang cun) in the Grand View Garden: rustic thatched cottages with yellow mud walls on the right, many apricot trees in blossom, a fence of woven green branches, a well with a pulley, neat vegetable plots, ducks and hens. Keep the left third calm (fields and pale sky). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-hengwu.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Alpinia Park (Hengwu yuan) in the Grand View Garden: a cool, plain grey-brick house on the right, half hidden by tall strangely shaped garden rocks covered with fragrant hanging vines and red-berried creepers, no flowering trees, a small stone bridge over water. Keep the left third calm (pale sky and water). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-longcui.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Green Lattice Nunnery (Longcui an) in the Grand View Garden: a small Buddhist nunnery on a green hill on the right with a red gate, a bronze incense burner, a dozen red plum trees in full bloom, a low table with a fine tea set and a small stove, stone steps. Keep the left third calm (pale sky and distant hills). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-ouxiang.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Lotus Fragrance Pavilion (Ouxiang xie) in the Grand View Garden: an open wooden water pavilion with red pillars on the right, standing in a lake full of lotus leaves and pink lotus flowers, a zigzag bridge leading to it, a painted punt, willows, a painter\u0027s table with rolled scrolls inside the pavilion. Keep the left third calm (open water and pale sky). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-qiushuang.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Autumn Freshness Studio (Qiushuang zhai) in the Grand View Garden: a spacious open hall on the right with its doors wide open, a big marble desk inside with many writing brushes, inkstones and a large vase of white chrysanthemums, tall paulownia trees and banana plants in the courtyard, a phoenix kite in the sky. Keep the left third calm (pale sky and distant roofs). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-rongqing.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the great main hall of a Qing-dynasty ducal mansion: a magnificent hall with painted beams, red pillars, a carved couch with cushions, tall vases and hanging lanterns seen through open doors on the right, marble steps, a pair of stone lions, potted plum trees. Keep the left third calm (courtyard wall and pale sky). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no signboards, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-xiaoxiang.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Bamboo Lodge (Xiaoxiang guan) in the Grand View Garden: a small quiet house with a moon window among hundreds of tall green bamboos on the right, a pebble path with moss, a narrow stream winding round the steps, a parrot on a perch under the eaves, books and a zither seen through the window. Keep the left third calm (mist and pale bamboo). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-yihong.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the Happy Red Court (Yihong yuan) in the Grand View Garden: an elegant courtyard house with red lattice windows and a covered gallery on the right, a great blossoming crab-apple tree on one side and broad green banana plants on the other, two cranes by a rock, hanging birdcages. Keep the left third calm (pale sky, wall and distant trees). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/m/scene-zhangfang.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A wide view of the steward\u0027s courtyard and accounts office of a Qing-dynasty ducal mansion: on the right an open-fronted room with a long counter, an abacus, piles of blank ledgers, silver ingots on scales, a big locked chest, a chiming clock; in the yard carts with sacks of grain, game birds and jars from the farms. Keep the left third calm (courtyard wall and pale sky). Same style as the reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no people, no seals, no border."
+    },
+    {
+        "file":  "art/p/tanchun.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Jia Tanchun from Dream of the Red Chamber: a bright, spirited, resolute young lady of 16 with an oval face, clear intelligent eyes, long firm brows and a level gaze, hair in a neat double bun with a gold phoenix-kite pin and red apricot blossom, a blue robe with a pattern of paulownia leaves and an orange-red collar. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/wangfuren.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Lady Wang from Dream of the Red Chamber: a grave, reserved noble matron of about 50, tired pious face, hair with a few grey strands in a plain formal bun with a jade pin, a sober dark teal robe with a muted pattern, a string of Buddhist prayer beads. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/xiangyun.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Shi Xiangyun from Dream of the Red Chamber: a merry, open-hearted, tomboyish young lady of 15 laughing, rosy cheeks slightly flushed with wine, hair a little loose with fallen peony petals in it, a warm orange-pink robe with a fur-trimmed collar and a gold unicorn pendant. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/xichun.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Jia Xichun from Dream of the Red Chamber: the youngest sister, a small solemn girl of 13 with a detached, thoughtful look, hair in two round side buns with ribbons, a pale turquoise robe with lotus flowers, holding a painter\u0027s brush near her shoulder. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/xifeng.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Wang Xifeng from Dream of the Red Chamber: a striking, commanding young married lady of 24, upturned phoenix eyes, arched slanting willow-leaf brows, sharp confident smile, elaborate high hair with a golden phoenix hairpin hung with pearls, a rich crimson brocade jacket with gold butterflies and a dark blue trim. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/xiren.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of the maid Xiren from Dream of the Red Chamber: a mild, sensible, caring 18-year-old head maidservant with a soft round face and a patient smile, tidy hair with osmanthus blossoms, a maid\u0027s blue-green waistcoat over a silver-pink jacket. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/yingchun.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of Jia Yingchun from Dream of the Red Chamber: a timid, soft, plump-cheeked young lady of 18 with a meek, slightly anxious expression, smooth hair with jasmine flowers, a pale lilac robe with small flowers. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/p/yuanchun.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "Bust portrait, three-quarter view, of the Imperial Consort Jia Yuanchun from Dream of the Red Chamber: a majestic young imperial consort of 26 with sad, homesick eyes, a splendid phoenix crown with pearls and kingfisher-blue ornaments, a golden-yellow and red court robe with phoenixes. Same style as the reference picture: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted flat colours with fine hatching, plain aged cream paper background. Head and shoulders fill the picture. No text, no seal, no border."
+    },
+    {
+        "file":  "art/e/flowers.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: Lin Daiyu (first reference: slender young lady, pale green and white robe) alone behind a garden hill in late spring, a small flower hoe on her shoulder and a silk bag in her hand, beside a little mound of earth where she buries fallen pink petals; petals drift on the wind and on a stream. Half hidden behind a rock on the far right, Jia Baoyu (second reference: red robe, gold coronet, red forehead band) listens sadly. Full figures, quiet and wide composition. Same style as the references: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/beating.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: in a study, the stern father Jia Zheng (first reference: black gauze hat, dark blue robe, long beard) has dropped to his knees with bowed head before his white-haired mother, Grandmother Jia (second reference: purple brocade robe), who leans on her cane at the doorway supported by a maid and points at him in anger; a bamboo rod lies abandoned on the floor; frightened servants stand back. No violence shown, nobody hurt. Full figures, dramatic wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/birthday.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: Shi Xiangyun (first reference: merry young lady, orange-pink robe) peacefully asleep on a long stone bench among garden rocks in early summer, her head on a cloth bundle of peony petals, fully dressed, fallen pink peony petals covering her robe and hair, her fan dropped on the ground, bees and butterflies about her; behind the rocks several young ladies and maids find her and smile. Full figures, wide composition. Same style as the second reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/cloak.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: late at night the sick maid Qingwen (first reference: red ribbon, hair loose, a quilted jacket round her shoulders) sits up in bed by one candle, mending a splendid cloak woven of shimmering green-gold peacock feathers stretched on a small bamboo hoop; Jia Baoyu (second reference: young nobleman in a red robe) holds the lamp closer and watches with worry; a chiming clock on the wall, dark window with snow. Full figures, intimate wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/consort.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: mourning in a great hall hung with white cloth and white lanterns; an empty phoenix crown rests on a cushion on an altar with candles and incense and a vase of fallen red pomegranate blossom; Lady Wang (first reference: matron with prayer beads, here in plain white mourning robes) weeps, Jia Zheng (second reference: long beard, here in white mourning robes) kneels with bowed head, a palace eunuch stands at the door. Full figures, solemn wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue and faded red tints on aged cream paper, flat colour. No text, no portrait, no memorial tablet, no seals, no border."
+    },
+    {
+        "file":  "art/e/curse.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: a scabby-headed barefoot Buddhist monk and a lame ragged Taoist priest stand in a rich bedroom; the monk holds up a small glowing jade pendant on a cord, while Jia Baoyu (first reference: young nobleman, red robe) lies pale and asleep in a curtained bed and white-haired Grandmother Jia (second reference) sits anxiously beside him; a small paper doll lies on the floor by the bed. Full figures, wide composition, candlelight. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/faraway.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: spring wind and light rain on a wide river; a big wooden ship with one tall sail and red ribbons waits at the quay; Jia Tanchun (first reference, now in a red bridal cloak over her blue robe) stands at the foot of the gangplank looking back; her father Jia Zheng (second reference: black gauze hat, dark blue robe) and weeping ladies stand on the bank under willows; a phoenix kite with a broken string drifts in the sky. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/granny.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: at a banquet in a garden hall, Granny Liu (first reference: old peasant woman, patched indigo jacket, hair stuck full of big chrysanthemums) stands up grinning with a pair of heavy long chopsticks chasing a pigeon\u0027s egg across the table, while white-haired Grandmother Jia (second reference) and Wang Xifeng (third reference: crimson jacket, golden phoenix pin) and several young ladies laugh helplessly. Full figures, lively wide composition. Same style as the fourth reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/jade.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: an autumn courtyard with bare trees and yellow leaves, yet one great crab-apple tree is strangely in full pink bloom; Jia Baoyu (first reference: red robe, gold coronet, his necklace now empty without its jade) sits on the steps smiling vacantly at nothing; the maid Xiren (second reference: blue-green waistcoat, silver-pink jacket) and other maids search anxiously with lanterns under bushes, in vases and boxes. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/match.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber, one picture in two halves divided by a garden wall and bamboo: on the left, in moonlit bamboo, Lin Daiyu (first reference: slender young lady, pale green and white robe) sits pale by a small brazier, letting sheets of poems burn; on the right, in a bright hall with red candles and red silk, Jia Baoyu (second reference: red wedding robe, gold coronet) stands bewildered beside a bride whose face is completely hidden under a red veil. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no characters on the decorations, no seals, no border."
+    },
+    {
+        "file":  "art/e/proposal.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: in an airy study with paulownia trees outside, an official matchmaker, a smiling plump woman with a red flower in her hair, offers a blank red betrothal card on a tray; Jia Tanchun (first reference: blue robe with paulownia leaves, orange-red collar) sits at her marble desk with one hand resting firmly on an open ledger, looking at the card without touching it; her father Jia Zheng (second reference: black gauze hat, dark blue robe) stands stroking his beard. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/raid.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: a winter night, imperial guards in embroidered uniforms with torches pour through the great red gate of the mansion; their commander holds up a rolled yellow silk scroll; Jia Zheng (first reference: black gauze hat, dark blue robe, long beard) kneels in the snow; clerks at a table list goods while guards carry out chests, vases and robes; on the steps white-haired Grandmother Jia (second reference) is held up by frightened ladies; an abandoned banquet table with lamps still lit in the hall. No violence. Full figures, dramatic wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/reform.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: Jia Tanchun (first reference: blue robe with paulownia leaves, orange-red collar) sits upright at a big desk with ledgers and an abacus, brush in hand, deciding household business; Li Wan (second reference: plain slate-blue robe) and Xue Baochai (third reference: honey-yellow robe, gold locket) sit beside her; a row of old garden women hold baskets of lotus root, bamboo shoots and roses, and two sour-faced stewardesses stand at the door; garden behind. Full figures, wide composition. Same style as the fourth reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/rent.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: a snowy mansion courtyard before New Year; an old weather-beaten farm bailiff in a sheepskin coat bows low with a long blank list in his hands, behind him carts loaded with deer, sturgeon, pheasants, charcoal and sacks of rice; on the steps Wang Xifeng (first reference: crimson jacket, golden phoenix pin) looks at him coldly holding a small brass hand-warmer, her maid Ping\u0027er (second reference: russet jacket, yellow waistcoat, keys) beside her. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/search.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: night, a search of the garden rooms; Jia Tanchun (first reference: blue robe with paulownia leaves, orange-red collar) stands proudly at her open door with maids holding candles, barring the way with a raised hand; facing her, Wang Xifeng (second reference: crimson jacket, golden phoenix pin) looks uneasy, with a group of grim old stewardesses carrying lanterns and keys, opened chests and scattered clothes on the floor. Full figures, dramatic wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/snow.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: deep snow, a thatched reed cottage open to a frozen river; Shi Xiangyun (first reference: merry girl, orange-pink robe, fur collar) and Jia Baoyu (second reference: red robe, gold coronet, here with a straw rain cape) roast skewers of venison over an iron stove and laugh, two more young ladies in red hooded cloaks beside them with paper and brushes, red plum blossom against the white. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/visit.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: the Imperial Consort Yuanchun (first reference: phoenix crown, golden-yellow court robe) home for one night at the Lantern Festival, holding the hands of her white-haired Grandmother Jia (second reference: purple brocade robe), both close to tears, on a terrace by the garden lake at night; hundreds of glowing lanterns in the trees and on painted boats, palace maids with fans standing back. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/wolf.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: a grey winter day at a lakeside pavilion with withered reeds and lotus; Jia Yingchun (first reference: timid young lady, pale lilac robe) sits with lowered head beside a folded red bridal robe; Jia Baoyu (second reference: red robe, gold coronet) stands by the railing looking away in sorrow; in the distance at the gate a coarse, burly military man on a horse waits with a red bridal sedan chair. Full figures, quiet wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    },
+    {
+        "file":  "art/e/yuanyang.jpg",
+        "by":  "AI (Codex)",
+        "license":  "own",
+        "made":  "2026-12-30",
+        "prompt":  "A story scene from Dream of the Red Chamber: the maid Yuanyang, a proud young woman of 20 in a pale blue waistcoat over a lotus-pink jacket, kneels in the great hall holding a long lock of her own cut hair in one hand and small scissors in the other, swearing an oath; white-haired Grandmother Jia (first reference) on the carved couch trembles with anger, Wang Xifeng (second reference: crimson jacket) and other ladies stand silent with lowered eyes. Full figures, wide composition. Same style as the third reference: hand-tinted Ming-dynasty woodblock print illustration, confident black ink outlines, muted ochre, grey-blue, pale green and faded red tints on aged cream paper, flat colour. No text, no seals, no border."
+    }
+]
