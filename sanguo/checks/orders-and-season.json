@@ -1,0 +1,89 @@
+{
+    "steps":  [
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "English"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Liu Bei 刘备"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Begin as Liu Bei"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "新野 Xinye"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Build trade"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "improved the trade"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Recruit soldiers"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "recruited"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Back to the map"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Officers"
+                  },
+                  {
+                      "do":  "shot"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "End season"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "1"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "Season report"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Next season"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "AD 200, Summer"
+                  }
+              ],
+    "page":  "/"
+}

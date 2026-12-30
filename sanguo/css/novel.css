@@ -1,0 +1,35 @@
+/* The novel reader (js/novel.js): a wide window with the chapter list on the left and the text beside it. */
+dialog.novel { width: min(1180px, 97vw); height: min(92vh, 900px); max-height: 92vh; padding: 0; overflow: hidden; display: none; flex-direction: column; }
+dialog.novel[open] { display: flex; }
+dialog.novel::backdrop { background: rgba(20, 12, 8, .55); }
+.nv-head, .nv-foot { display: flex; align-items: center; gap: 6px; padding: 6px 12px; flex: none; }
+.nv-head { border-bottom: 1px solid var(--line); }
+.nv-head h2 { margin: 0; font-size: 18px; } .nv-head h2 small { font-size: 12px; color: var(--muted); font-weight: normal; margin-left: 6px; }
+.nv-foot { border-top: 1px solid var(--line); flex-wrap: wrap; } .nv-where { min-width: 110px; text-align: center; color: var(--muted); }
+.nv-body { flex: 1; min-height: 0; display: flex; }
+.nv-body aside { width: 250px; flex: none; display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--soft); min-height: 0; }
+.nv-find { margin: 6px; height: 28px; padding: 0 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); color: var(--fg); }
+.nv-list { list-style: none; margin: 0; padding: 0 0 6px; overflow: auto; flex: 1; }
+.nv-list button { display: block; width: 100%; height: auto; min-height: 0; white-space: normal; box-shadow: none; text-align: left; border: 0; border-radius: 0; background: none; padding: 5px 10px; line-height: 1.35; color: var(--fg); cursor: pointer; }
+.nv-list button b { display: block; font-size: 11px; color: var(--muted); font-weight: normal; }
+.nv-list button:hover { background: var(--pick); } .nv-list button.on { background: var(--accent); color: var(--on); } .nv-list button.on b { color: var(--on); }
+.nv-none { padding: 8px 10px; }
+.nv-tabs { display: flex; gap: 2px; padding: 6px 6px 0; flex: none; } .nv-tabs button { flex: 1; height: 28px; font-size: 12px; padding: 0 6px; white-space: nowrap; }
+.nv-tabs button.on { background: var(--accent); color: var(--on); border-color: var(--accent); }
+.nv-mk { display: flex; align-items: stretch; } .nv-list .nv-mk > button:first-child { flex: 1; min-width: 0; }
+.nv-list .nv-x { width: 30px; flex: none; text-align: center; padding: 0; color: var(--muted); opacity: 0; }
+.nv-mk:hover .nv-x, .nv-list .nv-x:focus-visible { opacity: 1; } .nv-list .nv-x:hover { color: var(--accent); }
+.nv-snip { display: block; font-size: 12px; color: var(--muted); }
+.nv-text p.marked { border-left: 3px solid var(--accent); padding-left: 8px; background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.nv-text { flex: 1; min-width: 0; overflow: auto; padding: 18px clamp(16px, 5vw, 64px) 40px; line-height: 1.95; background: var(--panel); outline-offset: -3px; }
+.nv-text > * { max-width: 40em; margin-left: auto; margin-right: auto; }
+.nv-text header { text-align: center; margin-bottom: 18px; } .nv-text .hui { color: var(--accent); font-size: .7em; letter-spacing: .15em; }
+.nv-text .couplet p { margin: 2px 0; font-weight: bold; font-size: 1.25em; }
+.nv-text p { margin: 0 0 .7em; text-indent: 2em; } .nv-text header p, .nv-text .nv-end, .nv-text .muted, .nv-text .bad { text-indent: 0; }
+.nv-end { text-align: center; margin-top: 2em !important; color: var(--muted); }
+.nv-body aside { order: -2; } .nv-text[hidden] { display: none; }
+.nv-body.side .nv-text { border-right: 1px solid var(--line); } .nv-body.side .nv-text2 { border-right: 0; } .nv-body.side.prim-en .nv-text2 { order: -1; } .nv-body.side .nv-text > * { max-width: 32em; }
+.nv-head button.on { background: var(--accent); color: var(--on); }
+.nv-text2 { padding-left: clamp(12px, 2vw, 32px); } .nv-body.side .nv-text { padding-left: clamp(12px, 2vw, 32px); padding-right: clamp(12px, 2vw, 32px); }
+@media (max-width: 720px) { .nv-body.side .nv-text { border-right: 0; border-bottom: 1px solid var(--line); } }
+@media (max-width: 720px) { .nv-body { flex-direction: column; } .nv-body aside { width: auto; max-height: 28%; border-right: 0; border-bottom: 1px solid var(--line); } }

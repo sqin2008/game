@@ -1,0 +1,54 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "English"
+    },
+    {
+      "do": "click",
+      "on": "Begin as Sun Quan"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "click",
+      "on": "Officers"
+    },
+    {
+      "do": "key",
+      "value": "ArrowDown"
+    },
+    {
+      "do": "key",
+      "value": "ArrowDown"
+    },
+    {
+      "do": "expect",
+      "text": "Shenting"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "expect",
+      "text": "3 / 8"
+    },
+    {
+      "do": "key",
+      "value": "ArrowRight"
+    },
+    {
+      "do": "expect",
+      "text": "4 / 8"
+    },
+    {
+      "do": "expect",
+      "text": "granary"
+    }
+  ],
+  "page": "/"
+}

@@ -1,0 +1,32 @@
+/* The map: an old printed map, hand-tinted (js/map.js). It is a picture, so it keeps its paper colours in dark mode, only dimmer. */
+.mapbox { padding: 0; overflow: hidden; background: #cdb98e; }
+.m-mount { fill: #cdb98e; pointer-events: none; }
+.map { display: block; width: 100%; height: 100%; overflow: hidden; }
+.m-sea { fill: #a9c2b8; }
+.m-shore { fill: none; stroke: #c9d8cc; stroke-width: 14; stroke-opacity: .8; }
+.m-land { fill: #ecdfbf; }
+.m-wash { fill-opacity: .34; } .m-wash.on { fill-opacity: .58; }
+.m-border path { fill: none; stroke-width: 2.4; stroke-opacity: .65; stroke-dasharray: 9 3 2 3; }
+.m-coast { fill: none; stroke: #2a1f17; stroke-width: 2.4; } .m-coast2 { fill: none; stroke: #2a1f17; stroke-width: .8; stroke-opacity: .7; transform: translate(4px, 3px); }
+.m-river-ink { fill: none; stroke: #2f3c3a; stroke-width: 6.5; stroke-linecap: round; } .m-river-ink.wide { stroke-width: 9; }
+.m-river { fill: none; stroke: #8fb4b2; stroke-width: 4; stroke-linecap: round; } .m-river.wide { stroke-width: 6.4; }
+.m-hill { pointer-events: none; }
+.m-sea-t, .m-water { fill: #24403d; text-anchor: middle; font-size: 14px; letter-spacing: 3px; paint-order: stroke; stroke: #ecdfbf; stroke-width: 3px; stroke-opacity: .7; }
+.m-sea-t { font-size: 20px; letter-spacing: 10px; stroke: #a9c2b8; }
+.m-road { fill: none; stroke: #5a3b1e; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: .1 6.5; opacity: .85; } .m-road.on { stroke: #9c2a1f; stroke-width: 4; opacity: 1; }
+.m-city { cursor: pointer; outline: none; }
+.m-hit { fill: transparent; } .m-city:hover .m-hit, .m-city:focus-visible .m-hit { fill: #fff6dc; fill-opacity: .45; } .m-city.on .m-hit { fill: #fff6dc; fill-opacity: .6; stroke: #9c2a1f; stroke-width: 2; stroke-dasharray: 5 3; }
+.m-shadow { fill: #3a2a18; fill-opacity: .28; }
+.m-pole { stroke: #2a1f17; stroke-width: 1.8; } .m-banner { stroke: #2a1f17; stroke-width: .9; } .m-flag { fill: #fff; font-size: 10.5px; font-weight: 700; text-anchor: middle; }
+.m-label { fill: #f6ecd2; stroke: #2a1f17; stroke-width: 1; }
+.m-name { text-anchor: middle; fill: #21170e; font-size: 13px; font-weight: 700; } .m-city.own .m-name { fill: #8f1f16; }
+.m-num { text-anchor: middle; fill: #21170e; font-size: 11.5px; font-family: system-ui, "Microsoft YaHei", sans-serif; font-weight: 600; stroke: #f6ecd2; stroke-width: 3px; paint-order: stroke; }
+.m-dot { fill: #9c2a1f; stroke: #f6ecd2; stroke-width: 1.5; } .m-dotn { fill: #fff; font-size: 10.5px; font-weight: 700; text-anchor: middle; }
+.m-plate { fill: #f3e7c8; stroke: #2a1f17; stroke-width: 2; } .m-plate-in { fill: none; stroke: #2a1f17; stroke-width: .8; }
+.m-title text { fill: #2a1f17; text-anchor: middle; font-weight: 700; }
+.m-seal { fill: #a8281e; } .m-title .m-sealt { fill: #f6ecd2; font-size: 9.5px; font-weight: 700; }
+.m-compass circle { fill: #efe3c4; stroke: #2a1f17; stroke-width: 1.4; } .m-compass circle.in { fill: none; stroke-width: .7; }
+.m-compass .needle { fill: #f6ecd2; stroke: #2a1f17; stroke-width: 1; } .m-compass .north { fill: #a8281e; }
+.m-compass text { fill: #2a1f17; font-size: 10px; font-weight: 700; text-anchor: middle; }
+.m-frame { fill: none; stroke: #2a1f17; stroke-width: 3; pointer-events: none; } .m-frame.in { stroke-width: 1; }
+:root[data-theme="dark"] .mapbox { background: #ad9b78; } :root[data-theme="dark"] .map { filter: brightness(.84) saturate(.92); }

@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "English"
+    },
+    {
+      "do": "click",
+      "on": "Begin as Sun Quan"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "click",
+      "on": "Officers"
+    },
+    {
+      "do": "expect",
+      "text": "Red Cliffs"
+    },
+    {
+      "do": "shot"
+    }
+  ],
+  "page": "/",
+  "height": 860
+}

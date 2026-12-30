@@ -1,0 +1,66 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "English"
+    },
+    {
+      "do": "click",
+      "on": "Novel"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "type",
+      "on": "Find a chapter",
+      "value": "arrows"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "Chapter 46 / 120"
+    },
+    {
+      "do": "click",
+      "on": "中文"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "用奇谋孔明借箭"
+    },
+    {
+      "do": "click",
+      "on": "English"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "Chapter 46 / 120"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "expect_not",
+      "text": "Brewitt-Taylor"
+    }
+  ]
+}

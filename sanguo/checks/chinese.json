@@ -1,0 +1,84 @@
+{
+    "steps":  [
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "简体中文"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "刘备"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "奉刘备起兵"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "新野 5,500 3"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "兴办商贾"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "领命，新野商业增"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "武将"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "忠诚"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "玩法"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "骑克弓"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "结束本季"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "2"
+                  },
+                  {
+                      "do":  "shot"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "3"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "第"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "且听下回分解"
+                  },
+                  {
+                      "do":  "shot"
+                  }
+              ],
+    "page":  "/"
+}

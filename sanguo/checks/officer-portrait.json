@@ -1,0 +1,38 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "简体中文"
+    },
+    {
+      "do": "click",
+      "on": "曹操"
+    },
+    {
+      "do": "click",
+      "on": "奉曹操起兵"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "click",
+      "on": "许昌"
+    },
+    {
+      "do": "click",
+      "on": "荀彧 14 95 52 弓兵 待命"
+    },
+    {
+      "do": "expect",
+      "text": "关闭"
+    },
+    {
+      "do": "shot"
+    }
+  ],
+  "page": "/",
+  "height": 800
+}

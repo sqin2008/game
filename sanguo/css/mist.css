@@ -1,0 +1,27 @@
+/* Summoned fog (js/mist.js). The whole play lasts 6.4s: the fan goes up (0.4–1.6s), the fog rolls in from both sides and off
+ * the water (0.9–5s) while the far bank pales, then the words appear. */
+.callfog { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 16px; background: rgba(20, 14, 8, 0.72); }
+.callfog figure { margin: 0; width: min(1000px, 100%, calc((100vh - 90px) * 1.92)); background: #f4ecd8; color: #33291f; border: 3px solid #6e4526; border-radius: 6px; overflow: hidden; }
+.callfog svg { display: block; width: 100%; height: auto; }
+.callfog figcaption { display: flex; align-items: center; gap: 12px; padding: 8px 12px; font-size: 18px; }
+.callfog figcaption button { margin-left: auto; font-size: 13px; }
+.fg-got { opacity: 0; color: #5a6670; animation: fg-in 0.5s 4.6s forwards; }
+.fg-fan { transform-origin: 18px -34px; transform: rotate(40deg); animation: fg-fan 1.2s 0.4s ease-in-out forwards; }
+.fg-pale { opacity: 0; animation: fg-pale 3.4s 1.4s ease-in-out forwards; }
+.fg-bank { opacity: 0; animation: fg-roll 2.4s cubic-bezier(.2, .6, .3, 1) forwards; }
+.fg-drift { animation: fg-drift 3s ease-in-out infinite alternate; }
+.fg-wave { animation: fg-wave 5s linear infinite; }
+@keyframes fg-in { to { opacity: 1; } }
+@keyframes fg-fan { to { transform: rotate(-6deg); } }
+@keyframes fg-pale { to { opacity: 0.55; } }
+@keyframes fg-roll { from { opacity: 0; transform: translate(var(--fx), var(--fy)); } 30% { opacity: 0.9; } to { opacity: 0.92; transform: none; } }
+@keyframes fg-drift { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+@keyframes fg-wave { to { transform: translateX(120px); } }
+/* for people who ask for less movement: one still picture of the river in fog */
+.callfog.still * { animation: none !important; }
+.callfog.still .fg-got { opacity: 1; }
+.callfog.still .fg-fan { transform: rotate(-6deg); }
+.callfog.still .fg-pale { opacity: 0.55; }
+.callfog.still .fg-bank { opacity: 0.92; }
+@media (prefers-color-scheme: dark) { :root:not([data-palmtop-theme="light"]) .callfog svg { filter: brightness(0.86); } }
+:root[data-palmtop-theme="dark"] .callfog svg { filter: brightness(0.86); }

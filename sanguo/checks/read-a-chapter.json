@@ -1,0 +1,92 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "简体中文"
+    },
+    {
+      "do": "click",
+      "on": "曹操"
+    },
+    {
+      "do": "click",
+      "on": "奉曹操起兵"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "click",
+      "on": "结束本季"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "wait",
+      "value": "3"
+    },
+    {
+      "do": "click",
+      "on": "且听下回分解 →"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "click",
+      "on": "结束本季"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "wait",
+      "value": "3"
+    },
+    {
+      "do": "click",
+      "on": "且听下回分解 →"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "click",
+      "on": "回目"
+    },
+    {
+      "do": "expect",
+      "text": "共2回"
+    },
+    {
+      "do": "expect",
+      "text": "三军耗粮"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "key",
+      "value": "ArrowUp"
+    },
+    {
+      "do": "expect",
+      "text": "建安五年 夏"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+/* the list of chapters so far */
+.chapters { margin: 0; } .chapters.split { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+.reader { overflow: auto; } .reader > * { max-width: 75ch; } .reader .happened { margin: 0 0 10px; } .reader .happened p { margin-top: 6px; font-size: 14px; line-height: 1.6; } .reader .elegy { margin-bottom: 10px; }
+.reader .elegy p { font-style: italic; line-height: 1.6; } :lang(zh-Hans) .reader .elegy p, :lang(zh-Hant) .reader .elegy p { font-size: 17px; font-style: normal; letter-spacing: 3px; } .chapters h2 small { font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 6px; }
+.chapters td.hui { color: var(--accent); font-weight: 700; white-space: nowrap; width: 1%; }
+.chapters td.couplet { font-family: Georgia, "Songti SC", "SimSun", "Noto Serif SC", serif; font-size: 16px; letter-spacing: 2px; white-space: nowrap; } 
+.chapters td { white-space: nowrap; padding-top: 5px; padding-bottom: 5px; } .chapters td.what { white-space: normal; }
+.seal.mini { display: inline-block; font-size: 11px; padding: 0 4px; line-height: 16px; vertical-align: 1px; border-width: 1.5px; border-radius: 3px; letter-spacing: 1px; }
+.chapters .row { margin-top: 10px; }
+/* the closing poem when a lord falls (season report) */
+.elegy { margin: 4px 0; padding: 12px 22px; max-width: 60ch; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: Georgia, "Songti SC", "SimSun", "Noto Serif SC", serif; }
+.elegy figcaption { font: 13px system-ui, sans-serif; color: var(--muted); margin-bottom: 8px; }
+.story .elegy p { font-size: 15px; font-style: italic; line-height: 1.6; margin: 0; }
+:lang(zh-Hans) .story .elegy p, :lang(zh-Hant) .story .elegy p { font-size: 19px; font-style: normal; letter-spacing: 3px; line-height: 1.8; }
+.battle .side { font-size: 13px; } .battle .side h1 { font-size: 18px; }
+.fieldbox { padding: 0; overflow: hidden; background: #6f7d45; }
+.field-grid { position: relative; width: 100%; height: 100%; display: grid; grid-template-columns: repeat(15, 1fr); grid-template-rows: repeat(9, 1fr); }
+.cell { position: relative; height: auto; min-width: 0; padding: 0; border: 0; border-radius: 0; background: #a9b56b; box-shadow: inset 0 0 0 .5px #0002; } .cell svg { position: absolute; inset: 0; width: 100%; height: 100%; } .cell.t-w svg, .cell.t-g svg, .cell.t-b svg { transform: none; }
+.t-f { background: #7f9a55; } .t-h { background: #b8a868; } .t-m { background: #98947a; } .t-r { background: #5b93aa; } .t-b { background: #5b93aa; } .t-w, .t-g { background: #8f8676; } .t-c, .t-k { background: #cbb994; }
+/* painted ground: soft washes, grain, shores, a vignette */
+.cell { filter: brightness(var(--b, 1)); box-shadow: none; background-image: radial-gradient(circle at var(--r, 30%) 70%, #ffffff22, transparent 60%), radial-gradient(circle at 80% 20%, #0000001a, transparent 55%); }
+.t-p, .t-f { background-image: radial-gradient(circle at var(--r, 30%) 70%, #ffffff22, transparent 60%), radial-gradient(circle at 80% 20%, #0000001a, transparent 55%), radial-gradient(ellipse 3px 5px at 22% 38%, #5f7a3a99 98%, transparent), radial-gradient(ellipse 2px 4px at 70% 62%, #5f7a3a99 98%, transparent), radial-gradient(ellipse 2px 4px at 48% 82%, #e6e9a888 98%, transparent), radial-gradient(ellipse 3px 3px at 84% 30%, #e6e9a888 98%, transparent); }
+.cell.alt svg { transform: scaleX(-1); }
+.t-p { background-color: #a9b56b; } .t-f { background-color: #7f9a55; } .t-h { background-color: #b8a868; }
+.t-r, .t-b { background-color: #4e8aa4; background-image: linear-gradient(180deg, #ffffff26, transparent 40%, #00000022); }
+.cell.sn { box-shadow: inset 0 5px 4px -3px #3b4a2299; } .cell.ss { box-shadow: inset 0 -5px 4px -3px #3b4a2299; } .cell.sw { box-shadow: inset 5px 0 4px -3px #3b4a2299; } .cell.se { box-shadow: inset -5px 0 4px -3px #3b4a2299; }
+.cell.sn.ss, .cell.sn.sw, .cell.sn.se, .cell.ss.sw, .cell.ss.se, .cell.sw.se { box-shadow: inset 0 0 5px 1px #3b4a2299; }
+.field-grid::before { content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: .22; mix-blend-mode: multiply; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .15 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.field-grid::after { content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: radial-gradient(ellipse at center, transparent 55%, #2a1c0e55 100%); box-shadow: inset 0 0 0 3px #5a3d22, inset 0 0 0 5px #d9c48f88; }
+.unit::before { content: ''; position: absolute; left: 12%; right: 12%; bottom: 10%; height: 14%; border-radius: 50%; background: #1b110c55; filter: blur(2px); }
+.unit { z-index: 2; } .pop { z-index: 6; }
+.cell:hover { filter: brightness(calc(var(--b, 1) * 1.12)); } .cell::after { content: ''; position: absolute; inset: 1px; pointer-events: none; }
+.cell.go { cursor: pointer; } .cell.go::after { background: #2b62c84d; border: 2px solid #1f55bd; border-radius: 4px; } .cell.hit::after { background: #d2261a59; border: 3px solid #c01508; border-radius: 4px; } .cell.sel::after { border: 3px solid #ffe169; border-radius: 4px; background: #ffe16940; }
+/* fire: a glow on the ground, tongues of flame either side of the soldiers, smoke leaning with the wind, ash after */
+.cell::after { z-index: 2; }
+.cell.burning::before, .cell.burnt::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.cell.burning::before { background: radial-gradient(ellipse at 50% 75%, #ffb02ecc, #d8431b99 50%, #3a140866); animation: ember 1.1s ease-in-out infinite alternate; }
+.cell.burnt::before { background: radial-gradient(circle at 30% 70%, #e0651d66 0 2px, transparent 4px), radial-gradient(circle at 72% 45%, #e0651d55 0 2px, transparent 3px), radial-gradient(ellipse at var(--r, 30%) 55%, #17100bd9, #2c2118b3 55%, #2c211833 85%); }
+.cell.burnt svg, .cell.burning svg { filter: grayscale(.8) brightness(.55); }
+.blaze { position: absolute; width: 6.6667%; height: 11.1111%; z-index: 2; pointer-events: none; }
+.blaze svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .92; overflow: visible; }
+.tongue { transform-origin: 50% 100%; transform-box: fill-box; animation: lick .55s var(--d) ease-in-out infinite alternate; } .tongue.two { animation-duration: .7s; } .tongue.three { animation-duration: .45s; }
+.blaze.fresh svg { transform-origin: 50% 100%; animation: ignite .8s var(--age) ease-out both; }
+.smoke { position: absolute; left: 30%; top: 10%; width: 45%; height: 40%; border-radius: 50%; background: radial-gradient(circle, #2f2a26aa, transparent 70%); animation: smoke 2.6s var(--d) linear infinite; } .smoke.two { animation-delay: calc(var(--d) - 1.3s); }
+@keyframes ember { to { opacity: .65; } } @keyframes lick { from { transform: scale(1, .82) skewX(calc(var(--wx) * -5deg)); } to { transform: scale(.96, 1.1) skewX(calc(var(--wx) * -14deg)); } }
+@keyframes ignite { from { transform: scale(.2, 0); opacity: 0; } 60% { transform: scale(1.15, 1.3); opacity: 1; } to { transform: none; } }
+@keyframes smoke { from { opacity: 0; transform: translate(0, 0) scale(.5); } 25% { opacity: .9; } to { opacity: 0; transform: translate(calc(var(--wx) * 130%), calc(var(--wy) * 90% - 80%)) scale(1.8); } }
+@media (prefers-reduced-motion: reduce) { .cell.burning::before, .tongue, .blaze.fresh svg, .smoke { animation: none; } .smoke { opacity: .5; } }
+/* out of sight in the fog: the ground pales under a white veil */
+.cell.murk svg { opacity: .5; filter: grayscale(.7); }
+.cell.murk:not(.go):not(.hit):not(.sel)::after { inset: 0; background: #e6e9e4a6; }
+.units tr.lost { opacity: .6; }
+.wind { margin-top: 6px; color: var(--muted); } .wind b { color: var(--accent); } .wind small { display: block; font-size: 12px; }
+/* weather: rain falls in slanting strokes, fog drifts in pale banks; soldiers stay readable under both */
+.sky { position: absolute; inset: 0; z-index: 4; pointer-events: none; overflow: hidden; }
+.sky.rain { background-color: #1d33483d; }
+.sky.rain::before { content: ''; position: absolute; inset: -120px 0 0 -40px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='120'%3E%3Cpath d='M16 4l-7 22M58 30l-7 22M34 62l-7 22M72 84l-7 22M12 92l-6 18' stroke='%23e8f4ff' stroke-width='1.3' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E"); animation: rain .55s var(--now) linear infinite; }
+.sky.fog { background-color: #dfe3e02b; } .sky.fog::before { opacity: .65; }
+.sky.fog::before, .sky.fog::after { content: ''; position: absolute; inset: 0 -50%; background: radial-gradient(ellipse 18% 16% at 20% 30%, #f1f2ee99, transparent), radial-gradient(ellipse 24% 20% at 48% 72%, #f1f2eeaa, transparent), radial-gradient(ellipse 16% 22% at 74% 24%, #f1f2ee88, transparent), radial-gradient(ellipse 20% 14% at 86% 82%, #f1f2ee99, transparent); animation: drift 26s var(--now) ease-in-out infinite alternate; }
+.sky.fog::after { transform: scale(-1); animation-duration: 37s; opacity: .45; }
+@keyframes rain { to { transform: translate(-38px, 120px); } } @keyframes drift { from { translate: -12% 0; } to { translate: 12% 0; } }
+.blaze.damp:not(.fresh) svg { opacity: .7; transform-origin: 50% 100%; transform: scale(.75); }
+@media (prefers-reduced-motion: reduce) { .sky::before, .sky::after { animation: none !important; } }
+.unit { position: absolute; width: 6.6667%; height: 11.1111%; pointer-events: none; transition: left .24s, top .24s; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.unit img { position: absolute; bottom: 12%; height: 96%; max-width: 124%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 1px 0 #1b110c99) drop-shadow(0 2px 2px #0005); } .unit img.flip { transform: scaleX(-1); }
+.unit img.cavalry { height: 100%; max-width: 132%; }
+.banner { position: absolute; left: 8%; bottom: 30%; height: 82%; width: 2px; background: #3a2414; font-style: normal; z-index: 0; } .banner.flip { left: auto; right: 8%; }
+.banner span { position: absolute; top: 0; left: 2px; padding: 2px 3px 3px; background: var(--c); color: #f6ecd2; font: 700 11px/1 "Songti SC", "SimSun", "Noto Serif SC", serif; border: 1px solid #1b110c; border-left: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%); } .banner.flip span { left: auto; right: 2px; border-left: 1px solid #1b110c; border-right: 0; } .unit b { position: relative; z-index: 1; padding: 0 5px; border-radius: 3px; background: var(--c); color: #fff; font-size: 12px; line-height: 17px; white-space: nowrap; border: 1px solid #fff9; font-variant-numeric: tabular-nums; }
+.unit.done img { filter: grayscale(.75) brightness(.85); } .unit.hid { opacity: .6; } .daze { position: absolute; top: -4px; right: 4px; font-style: normal; font-size: 18px; }
+.pop { position: absolute; transform: translate(-50%, 0); padding: 1px 7px; border-radius: 4px; background: #1b110cdd; color: #ffe9a8; font-weight: 700; font-size: 14px; white-space: nowrap; pointer-events: none; animation: pop 1.5s both; z-index: 5; } @keyframes pop { from { opacity: 0; translate: 0 8px; } 15% { opacity: 1; } 75% { opacity: 1; } to { opacity: 0; translate: 0 -34px; } }
+.cmds { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; margin: 8px 0; } .cmds button { padding: 0 6px; font-size: 12.5px; } .cmds button:first-child { grid-column: span 2; } kbd { margin-left: 5px; font: 11px system-ui, sans-serif; opacity: .7; }
+.hint { margin-top: 8px; padding: 6px 9px; min-height: 48px; border-left: 4px solid var(--accent); background: var(--soft); }
+.log { margin: 0; padding: 0; list-style: none; font-size: 12.5px; } .log li { padding: 2px 0; } .log li:not(:first-child) { color: var(--muted); }
+.duel { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; text-align: center; } .duel img { width: 130px; height: 130px; border-radius: 5px; } .duel div { display: grid; justify-items: center; gap: 3px; } .duel .meter { width: 130px; height: 8px; } .duel > span { font: 700 26px Georgia, serif; color: var(--bad); }

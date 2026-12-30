@@ -1,0 +1,69 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "简体中文"
+    },
+    {
+      "do": "click",
+      "on": "续前局"
+    },
+    {
+      "do": "click",
+      "on": "演义"
+    },
+    {
+      "do": "wait",
+      "value": "2"
+    },
+    {
+      "do": "click",
+      "on": "第三十一回 曹操仓亭破本初 玄德荆州依刘表"
+    },
+    {
+      "do": "wait",
+      "value": "2"
+    },
+    {
+      "do": "click",
+      "on": "🔖 书签"
+    },
+    {
+      "do": "expect",
+      "text": "书签 (1)"
+    },
+    {
+      "do": "click",
+      "on": "第三十二回 夺冀州袁尚争锋 决漳河许攸献计"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "第三十二回 / 120"
+    },
+    {
+      "do": "click",
+      "on": "🔖 书签 (1)"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "click",
+      "on": "第三十一回 曹操仓亭破本初 玄德荆州依刘表"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "第三十一回 / 120"
+    }
+  ]
+}

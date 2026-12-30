@@ -1,0 +1,6 @@
+{
+  "what": "A classic turn-based strategy game of the Three Kingdoms, in the manner of the old Three Kingdoms strategy games: choose Liu Bei, Cao Cao or Sun Quan, run cities season by season, win officers, fight battles on a field of squares, unite China",
+  "controls": "mouse, with keys for the common commands",
+  "style": "paper map and lacquer red, Chinese names beside English ones, light and dark",
+  "notes": "The person's wishes for the game. Numbers to tune are in js/settings.js."
+}

@@ -1,0 +1,72 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "续前局"
+    },
+    {
+      "do": "click",
+      "on": "观赏全图"
+    },
+    {
+      "do": "key",
+      "value": "ArrowRight"
+    },
+    {
+      "do": "key",
+      "value": "ArrowRight"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "key",
+      "value": "End"
+    },
+    {
+      "do": "expect",
+      "text": "14 / 14"
+    },
+    {
+      "do": "key",
+      "value": "ArrowRight"
+    },
+    {
+      "do": "expect",
+      "text": "1 / 14"
+    },
+    {
+      "do": "click",
+      "on": "上一幅"
+    },
+    {
+      "do": "expect",
+      "text": "14 / 14"
+    },
+    {
+      "do": "key",
+      "value": "ArrowLeft"
+    },
+    {
+      "do": "expect",
+      "text": "13 / 14"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "expect_not",
+      "text": "/ 14"
+    }
+  ],
+  "width": 1400,
+  "height": 820
+}

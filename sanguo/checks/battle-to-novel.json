@@ -1,0 +1,45 @@
+{
+  "steps": [
+    {
+      "do": "select",
+      "on": "Language 语言",
+      "value": "简体中文"
+    },
+    {
+      "do": "click",
+      "on": "续前局"
+    },
+    {
+      "do": "click",
+      "on": "新野 3,359"
+    },
+    {
+      "do": "click",
+      "on": "出兵"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "wait",
+      "value": "2"
+    },
+    {
+      "do": "click",
+      "on": "读《演义》第三十一回"
+    },
+    {
+      "do": "expect",
+      "text": "曹操仓亭破本初"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "expect",
+      "text": "结束回合"
+    }
+  ]
+}

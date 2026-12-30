@@ -1,0 +1,33 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "续前局"
+    },
+    {
+      "do": "click",
+      "on": "观赏全图"
+    },
+    {
+      "do": "expect",
+      "text": "关闭"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "key",
+      "value": "Escape"
+    },
+    {
+      "do": "expect_not",
+      "text": "关闭"
+    }
+  ],
+  "width": 1400,
+  "height": 820
+}

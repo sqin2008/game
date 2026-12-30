@@ -1,0 +1,72 @@
+{
+    "steps":  [
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "简体中文"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "时值建安五年"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "刘备"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "奉刘备起兵"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "建安五年 春"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "结束本季"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "3"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "建安五年 夏"
+                  },
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "繁體中文"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "建安五年 夏"
+                  },
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "English"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "AD 200, Summer"
+                  },
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "简体中文"
+                  },
+                  {
+                      "do":  "shot"
+                  }
+              ],
+    "page":  "/"
+}

@@ -1,0 +1,89 @@
+{
+    "steps":  [
+                  {
+                      "do":  "select",
+                      "on":  "Language 语言",
+                      "value":  "English"
+                  },
+                  {
+                      "do":  "shot"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Cao Cao 曹操"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Begin as Cao Cao"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Enter"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "许昌 Xuchang"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "⚔ Attack"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "The battle of Runan"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Plain 5,5"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "1"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "Moved"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "End turn"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "3"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "Day 2 of 20"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Let the officers fight"
+                  },
+                  {
+                      "do":  "wait",
+                      "value":  "1"
+                  },
+                  {
+                      "do":  "click",
+                      "on":  "Go on"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "key",
+                      "value":  "Escape"
+                  },
+                  {
+                      "do":  "expect",
+                      "text":  "Your cities"
+                  }
+              ],
+    "page":  "/"
+}
